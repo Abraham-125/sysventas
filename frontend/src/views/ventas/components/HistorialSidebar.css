@@ -1,0 +1,43 @@
+.historial-sidebar .offcanvas-header {
+  background-color: #116d56;
+
+  color: white;
+  border-radius: 40px 40px 0 0;
+}
+
+.historial-sidebar .offcanvas-header h5 {
+  margin-left: 20px;
+}
+
+.historial-sidebar .offcanvas-body.dark-mode {
+  background-image: linear-gradient(to top, #000000, #3b3b3b) !important;
+}
+
+.historial-sidebar.offcanvas {
+  background-color: #ff00f2 !important;
+  height: 320px !important;
+  border-radius: 40px 40px 0 0;
+}
+
+.historial-sidebar .card {
+  margin-top: 10px;
+  border: none;
+  padding: 10px;
+}
+
+.historial-sidebar .card.dark-mode {
+  background-image: linear-gradient(to bottom, #141414, #2c2c2c) !important;
+  color: white;
+}
+
+.historial-sidebar .offcanvas-body {
+  overflow-x: auto;
+  white-space: nowrap;
+  padding: 0;
+  background-image: linear-gradient(to bottom, #d3c7c7, #939c9e);
+  max-height: 300px;
+}
+
+.historial-sidebar .btn-close {
+  margin-right: 10px !important;
+}

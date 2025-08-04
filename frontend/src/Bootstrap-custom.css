@@ -1,0 +1,16 @@
+.btn-primary {
+  background-image: linear-gradient(
+    to right,
+    rgb(255, 149, 78) 0%,
+    rgb(230, 85, 1) 100%
+  );
+  color: white;
+  border: none;
+  --bs-btn-bg: rgb(218, 109, 36);
+  font-size: 18px;
+  font-weight: bold !important;
+}
+
+.form-control {
+  border-radius: 10px;
+}

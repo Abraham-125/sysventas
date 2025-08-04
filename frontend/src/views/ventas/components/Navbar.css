@@ -1,0 +1,62 @@
+.navbar {
+  background-image: linear-gradient(
+    to right,
+    rgba(150, 42, 0),
+    rgb(255, 123, 0),
+    rgb(150, 42, 6)
+  );
+  padding-bottom: 20px !important;
+  height: 80px;
+  color: white;
+}
+
+.nav-link.active {
+  color: white !important;
+  border: none;
+  border-radius: 10px;
+  margin: 5px;
+  font-size: 20px !important;
+  font-weight: bold !important;
+}
+/* 📍 Botón de navegación no activo */
+.btn-nav {
+  color: rgba(255, 255, 255, 0.616) !important;
+  border: none;
+  border-radius: 10px;
+  margin: 5px;
+  font-size: 20px !important;
+  font-weight: bold !important;
+}
+
+/* 📍 Botón de navegación activo */
+.btn-navactive {
+  color: white !important;
+  border: none;
+  border-radius: 10px;
+  margin: 5px;
+  font-size: 20px !important;
+  font-weight: bold !important;
+}
+
+.bi {
+  position: fixed;
+  left: 18px;
+  scale: 1.6;
+  top: 23px;
+}
+
+.sesion {
+  margin-left: 36px;
+}
+
+.btns-categorias {
+  margin-left: px;
+}
+
+.select-sucursal {
+  margin-left: 50px;
+}
+
+.label-sucursal {
+  color: white;
+}

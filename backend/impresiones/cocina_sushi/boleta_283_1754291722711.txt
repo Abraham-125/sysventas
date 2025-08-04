@@ -1,0 +1,8 @@
+ORDEN COCINA - Sushi
+Boleta: 283
+Fecha: 04-08-2025
+Hora: 03:15:22
+Sucursal: Peñalolén
+------------------------------------------------
+Productos:
+• ceviche de salmon y camarones x2

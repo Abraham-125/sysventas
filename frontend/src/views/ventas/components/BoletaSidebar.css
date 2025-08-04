@@ -1,0 +1,224 @@
+#sidebarBoleta {
+  height: 100vh;
+  border-radius: 50px 0px 0px 50px;
+}
+
+.offcanvas-body {
+  overflow-y: hidden !important;
+}
+
+#sidebarBoleta .offcanvas-body {
+  border: none;
+  border-radius: 50px 0px 0px 0px;
+  background-image: linear-gradient(
+    to left,
+    rgb(255, 123, 47) 60%,
+    rgb(204, 81, 10)
+  );
+  padding-left: 40px !important;
+}
+
+#sidebarBoleta .btn-cerrar {
+  width: 120px;
+}
+
+.boleta-contenedor {
+  border-radius: 0px 0px 0px 30px;
+  margin: 10px auto;
+}
+
+.boleta-encabezado {
+  margin: auto;
+  padding: 0;
+  height: 40px;
+  border-radius: 30px 0px 0px 0px;
+  background-color: #ffffffff;
+}
+
+.boleta-encabezado.dark-mode {
+  background-color: rgb(0, 0, 0);
+}
+
+.boleta-productos {
+  height: 25vh;
+  overflow-y: auto;
+  margin: auto;
+  padding: 0 !important;
+  background-image: linear-gradient(to bottom, #ffffffff, #c9c9c9ff);
+}
+.boleta-productos.dark-mode {
+  background-image: linear-gradient(to bottom, rgb(0, 0, 0), rgb(31, 31, 31));
+  color: white;
+}
+
+.boleta-item-par {
+  background-color: rgb(96, 96, 105) !important;
+  color: rgb(255, 255, 255) !important;
+  border: none !important;
+}
+
+.boleta-item-impar {
+  background-color: #ffffffff !important;
+  color: #000000 !important;
+  border: none !important;
+}
+
+.boleta-item-par.dark-mode {
+  background-color: rgb(0, 0, 0) !important;
+  color: rgb(255, 255, 255) !important;
+}
+
+.boleta-item-impar.dark-mode {
+  background-color: rgb(48, 48, 48) !important;
+  color: #ffffff !important;
+}
+
+.boleta-item {
+  border: none;
+  font-weight: bold;
+  font-size: 17px;
+  padding-left: 0px;
+  margin: 0;
+}
+
+.boleta-total {
+  border-top: 3px solid white;
+  height: 130px;
+  margin: auto;
+  color: rgb(202, 202, 202);
+  background-image: linear-gradient(
+    to bottom,
+    rgb(68, 68, 68) 33%,
+    rgb(26, 26, 26) 33%,
+    rgb(47, 47, 47) 66%,
+    black 66%
+  );
+
+  padding: 5px;
+}
+
+.boleta-total-contenido {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.boleta-opciones {
+  margin-top: 0px;
+}
+
+.boleta-cerrar {
+  height: 100px;
+  margin: auto;
+}
+
+.btn-custom-boleta-der {
+  border-radius: 0px 20px 20px 0px !important;
+}
+
+.btn-custom-boleta-izq {
+  border-radius: 20px 0px 0px 20px !important;
+}
+
+.btn-custom-boleta-izq,
+.btn-custom-boleta-der {
+  background-color: rgb(185, 74, 1) !important;
+
+  margin-top: 10px !important;
+  border: none !important;
+  color: white !important;
+  font-size: 20px !important;
+  font-weight: bold !important;
+}
+
+.btn-custom-boleta-izq:hover,
+.btn-custom-boleta-der:hover {
+  background-color: #6b2903 !important;
+}
+
+.boleta-cerrar .btn-success {
+  margin-top: 20px !important;
+  color: white;
+  height: 50px;
+  font-size: 23px !important;
+  font-weight: bold !important;
+  border: none !important;
+  border-radius: 10px !important;
+}
+
+.boleta-cerrar .btn-success:hover {
+  background-color: #125e32 !important;
+}
+
+/* ❌ Botón de acción de alerta */
+.btn-danger {
+  background-color: #e65400 !important;
+}
+.btn-danger:hover {
+  background-color: #9b3900 !important;
+}
+
+.boleta-productos::-webkit-scrollbar {
+  width: 10px;
+}
+
+.boleta-productos::-webkit-scrollbar-thumb {
+  background-color: #3bb3a3;
+}
+
+/* Fade animation */
+.modal.fade {
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.modal.fade.show {
+  opacity: 1;
+}
+
+.btn-eliminar {
+  width: 30px;
+  height: 30px;
+}
+
+#comentario {
+  width: 94%;
+  max-height: 60px;
+}
+
+#medioPago {
+  height: 50px;
+}
+
+#tipoEntrega {
+  height: 50px;
+}
+
+.form-select.dark-mode {
+  background-color: black;
+  color: white;
+  border: none;
+}
+.form-control {
+  border-radius: 5px !important;
+}
+
+.form-control.dark-mode {
+  background-color: black;
+  color: white;
+  border: none;
+}
+
+.form-control.dark-mode::placeholder {
+  color: white;
+}
+.form-control.dark-mode:focus {
+  background-color: black;
+  color: white;
+}
+
+label {
+  color: rgb(0, 0, 0);
+  font-weight: 600 !;
+  padding: 0px !important;
+}

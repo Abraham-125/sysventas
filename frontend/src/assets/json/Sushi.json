@@ -1,0 +1,334 @@
+{
+  "Entradas": [
+    {
+      "id": 1,
+      "nombre": "Camarones Furay",
+      "descripcion": "10 Unidades de camarones apanados en panko, relleno con queso crema y salsa a elección.",
+      "precio": 6000
+    },
+    {
+      "id": 2,
+      "nombre": "Ceviche de Salmon y Camarones",
+      "descripcion": "Ceviche de salmón y camarones, acompañado de cebolla morada, cilantro y camote.",
+      "precio": 6000
+    },
+    {
+      "id": 3,
+      "nombre": "Furay de Verduras",
+      "descripcion": "zapallo italiano, berenjena, zanahoria y cebolla morada",
+      "precio": 5000
+    },
+    {
+      "id": 4,
+      "nombre": "Gyozas",
+      "descripcion": "(pollo, cerdo, camarón o verderas) 5 unidades de gyozas fritas, acompañadas de salsa de soya.",
+      "precio": 4000
+    },
+    {
+      "id": 5,
+      "nombre": "Pollo Furay",
+      "descripcion": "10 Unidades de pollo apanado en panko, relleno con queso crema y salsa a elección.",
+      "precio": 5500
+    }
+  ],
+  "Especial Rolls": [
+    {
+      "id": 1,
+      "nombre": "Futomaki Roll",
+      "descripcion": "Roll de 10 pz envueltas en alga nori con base de arroz, relleno con queso crema, proteína y salsa a elección.",
+      "precio": 7000
+    },
+    {
+      "id": 2,
+      "nombre": "Tori Roll",
+      "descripcion": "Roll de 10 pz envueltas en pollo apanado en panko, relleno con camarón, queso crema y salsa a elección.",
+      "precio": 8500
+    },
+    {
+      "id": 3,
+      "nombre": "Rainbow Roll",
+      "descripcion": "Roll de 10 pz envuelto en tricolor de palta y salmón, base arroz relleno con queso crema, proteína y salsa.",
+      "precio": 8500
+    },
+    {
+      "id": 4,
+      "nombre": "Sake Furay",
+      "descripcion": "Roll de 10 piezas envuelto en salmón, camarón, apanado en panko, relleno con queso crema, cebollín y salsa.",
+      "precio": 8500
+    },
+    {
+      "id": 5,
+      "nombre": "Yakero Acevichado sin Arroz",
+      "descripcion": "Roll de 10 piezas con camarón, queso crema, palta, cebollín, salmón y salsa acevichada, sin base de arroz.",
+      "precio": 10000
+    }
+  ],
+  "Gohan": [
+    {
+      "id": 1,
+      "nombre": "Gohan Pollo Crispy",
+      "descripcion": "Gohan de pollo Crispy, pollo apanado, queso crema, cebollín, palta, sésamo.",
+      "precio": 6000
+    },
+    {
+      "id": 2,
+      "nombre": "Gohan de Camarón en Salsa Acevichada",
+      "descripcion": "Gohan de camarón en salsa acevichada, queso crema, cebollín, palta, sésamo.",
+      "precio": 6000
+    },
+    {
+      "id": 3,
+      "nombre": "Gohan Pollo",
+      "descripcion": "Base de arroz, queso crema, cebollín, pollo teriyaki, palta y sésamo.",
+      "precio": 6000
+    },
+    {
+      "id": 4,
+      "nombre": "Gohan Camarón Salmón",
+      "descripcion": "Base de arroz, queso crema, cebollín, camarón, salmón, palta y sésamo.",
+      "precio": 6000
+    },
+    {
+      "id": 5,
+      "nombre": "Gohan Camarón Apanado",
+      "descripcion": "Base de arroz, queso crema, cebollín, palta, sésamo y camarón apanado.",
+      "precio": 6000
+    },
+    {
+      "id": 6,
+      "nombre": "Gohan Mixto",
+      "descripcion": "Base de arroz, queso crema, cebollín, pollo teriyaki, camarón, salmón, kanikama, palta y sésamo.",
+      "precio": 6000
+    }
+  ],
+  "Hand Rolls": [
+    {
+      "id": 1,
+      "nombre": "Hand Roll Pollo",
+      "descripcion": "Base de arroz apanado en panko, relleno con queso crema, cebollín y pollo.",
+      "precio": 3500
+    },
+    {
+      "id": 2,
+      "nombre": "Hand Roll Camarón",
+      "descripcion": "Base de arroz apanado en panko, relleno con queso crema, cebollín y camarón.",
+      "precio": 4000
+    },
+    {
+      "id": 3,
+      "nombre": "Hand Roll Salmón",
+      "descripcion": "Base de arroz apanado en panko, relleno con queso crema, cebollín y salmón.",
+      "precio": 4500
+    },
+    {
+      "id": 4,
+      "nombre": "Hand Roll Champiñón",
+      "descripcion": "Base de arroz apanado en panko, relleno con queso crema, cebollín y champiñón.",
+      "precio": 3000
+    },
+    {
+      "id": 5,
+      "nombre": "Hand Roll Pollo Pimentón",
+      "descripcion": "Base de arroz apanado en panko, relleno con queso crema, pimentón y pollo.",
+      "precio": 4000
+    },
+    {
+      "id": 6,
+      "nombre": "Hand Roll Pollo Palta",
+      "descripcion": "Base de arroz apanado en panko, relleno con queso crema, palta y pollo.",
+      "precio": 4000
+    },
+    {
+      "id": 7,
+      "nombre": "Hand Roll Pollo Palmito",
+      "descripcion": "Base de arroz apanado en panko, relleno con queso crema, palmito y pollo.",
+      "precio": 4000
+    },
+    {
+      "id": 8,
+      "nombre": "Hand Roll Pollo Champiñón",
+      "descripcion": "Base de arroz apanado en panko, relleno con queso crema, champiñones y pollo.",
+      "precio": 4000
+    },
+    {
+      "id": 9,
+      "nombre": "Hand Roll Churrasco",
+      "descripcion": "Base de arroz apanado en panko, relleno con queso crema, cebollín y churrasco.",
+      "precio": 4000
+    },
+    {
+      "id": 10,
+      "nombre": "Hand Roll Camarón Salmón",
+      "descripcion": "Base de arroz apanado en panko, relleno con queso crema, camarón y salmón.",
+      "precio": 4500
+    },
+    {
+      "id": 11,
+      "nombre": "Hand Roll Kanikama",
+      "descripcion": "Base de arroz apanado en panko, relleno con queso crema, cebollín y kanikama.",
+      "precio": 3000
+    }
+  ],
+  "Poked": [
+    {
+      "id": 1,
+      "nombre": "Poked de Camaron en salsa acevichada",
+      "descripcion": "Base de arroz de sushi, camaron rebozado en salsa acevichada, repollo encurtido, mango, zanahoria, palta, cancha, cilantro, cebollín, semillas de sesamo y salsa.",
+      "precio": 6500
+    }
+  ],
+  "Postres": [
+    {
+      "id": 1,
+      "nombre": "Pie de Limón",
+      "descripcion": "Masa crujiente, rellena de crema de limón cubierta con merengue italiano, Individual.",
+      "precio": 2500
+    },
+    {
+      "id": 2,
+      "nombre": "Tartaleta de Fruta",
+      "descripcion": "",
+      "precio": 2500
+    },
+    {
+      "id": 3,
+      "nombre": "C de Arandono",
+      "descripcion": "",
+      "precio": 4000
+    }
+  ],
+  "Premium": [
+    {
+      "id": 1,
+      "nombre": "Yakero Burguer Roll 10 piezas",
+      "descripcion": "Relleno de hamburguesa, lechuga y papas hilo. Cubierto de queso cheddar fundido y salsa teriyaki-mayo.",
+      "precio": 8000
+    },
+    {
+      "id": 2,
+      "nombre": "Sake Mango Roll 10 piezas",
+      "descripcion": "Relleno de Salmón, mango y queso crema. Envuelto en palta y salsa de mango.",
+      "precio": 7500
+    },
+    {
+      "id": 3,
+      "nombre": "Ebi Rock & Roll 10 piezas",
+      "descripcion": "Relleno de camarón, queso crema y palta. Envuelto en Salmón y frito en panko, cubierto de camote crispy y salsa acevichada.",
+      "precio": 9000
+    },
+    {
+      "id": 4,
+      "nombre": "Mechada Roll 10 piezas",
+      "descripcion": "Relleno de carne mechada, palta y queso crema, apanado con panko, cubierto de salsa teriyaki y cebolla crispy.",
+      "precio": 6500
+    },
+    {
+      "id": 5,
+      "nombre": "Loko Roll 10 piezas",
+      "descripcion": "Relleno de carne mechada y queso mozarella, apanado con panko y cubierto de papas hilo y salsa teriyaki.",
+      "precio": 6500
+    },
+    {
+      "id": 6,
+      "nombre": "Torta de Sushi",
+      "descripcion": "Sabrosa torta de sushi rellena de palta, queso crema y salmón. Para celebrar tu cumpleaños o cualquier ocasión especial.",
+      "precio": 30000
+    },
+    {
+      "id": 7,
+      "nombre": "El Barco Yakero",
+      "descripcion": "60 piezas de sushi, 30 piezas de sushi fritos y 30 piezas de sushi tradicionales. Se deja garantía por el barco.",
+      "precio": 25000
+    }
+  ],
+  "Promociones": [
+    {
+      "id": 1,
+      "nombre": "Promo 20 piezas",
+      "descripcion": "10 avocados california... + 2 salsas de soya y 1 salsa teriyaki.",
+      "precio": 7500
+    },
+    {
+      "id": 2,
+      "nombre": "Promo 30 piezas",
+      "descripcion": "10 avocados california... + 2 salsas de soya y 1 salsa teriyaki.",
+      "precio": 12000
+    },
+    {
+      "id": 3,
+      "nombre": "Promo 40 piezas",
+      "descripcion": "20 avocados california... + 2 salsas de soya y 1 salsa teriyaki.",
+      "precio": 15000
+    },
+    {
+      "id": 4,
+      "nombre": "Promo 50 piezas",
+      "descripcion": "10 avocados en palta, 10 avocados sésamo, 10 avocados de ciboulette, 20 avocados furay.",
+      "precio": 20000
+    },
+    {
+      "id": 5,
+      "nombre": "Promo 60 piezas",
+      "descripcion": "10 avocados en palta, 10 avocados en queso crema, 10 avocados sésamo, 10 avocados ciboulette, 20 avocados furay.",
+      "precio": 24000
+    },
+    {
+      "id": 6,
+      "nombre": "Promo 80 piezas",
+      "descripcion": "20 avocados en palta, 20 avocados en queso crema, 10 avocados sésamo, 10 avocados ciboulette, 20 avocados furay.",
+      "precio": 32000
+    },
+    {
+      "id": 7,
+      "nombre": "Promo Yakero Tori",
+      "descripcion": "Roll de 40 pz apanadas de pollo furay con queso crema, cebollín y 4 salsas a elegir.",
+      "precio": 14000
+    }
+  ],
+  "Rolls": [
+    {
+      "id": 1,
+      "nombre": "California Roll",
+      "descripcion": "Roll de 10 pz con base de arroz, queso crema y palta, proteína, salsa a elección.",
+      "precio": 4500
+    },
+    {
+      "id": 2,
+      "nombre": "Avocado Roll",
+      "descripcion": "Roll de 10 pz con base de arroz, queso crema y cebollín, proteína y salsa a elección.",
+      "precio": 5500
+    },
+    {
+      "id": 3,
+      "nombre": "Sake Roll",
+      "descripcion": "Roll de 10 pz con base de arroz, queso crema y cebollín, proteína y salsa a elección.",
+      "precio": 7000
+    },
+    {
+      "id": 4,
+      "nombre": "Furay Roll",
+      "descripcion": "Roll de 10 pz con base de arroz, queso crema y cebollín, proteína y salsa a elección.",
+      "precio": 4500
+    },
+    {
+      "id": 5,
+      "nombre": "Cheese Roll",
+      "descripcion": "Roll de 10 pz con base de arroz, palta y cebollín, proteína y salsa a elección.",
+      "precio": 5500
+    }
+  ],
+  "Bebestibles": [
+    {
+      "id": 1,
+      "nombre": "Bebidas de 1.5 L",
+      "descripcion": "Fanta Naranja, Sprite, Sprite Zero, Coca-Cola y Coca-Cola Sin Azúcar",
+      "precio": 3500
+    },
+    {
+      "id": 2,
+      "nombre": "Latas de 350 ml",
+      "descripcion": "Fanta Naranja, Sprite, Sprite Zero, Coca-Cola y Coca-Cola Sin Azúcar",
+      "precio": 2000
+    }
+  ]
+}

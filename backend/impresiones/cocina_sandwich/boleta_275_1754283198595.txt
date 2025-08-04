@@ -1,0 +1,11 @@
+ORDEN COCINA - Sandwich
+Boleta: 275 (2/2)
+Fecha: 04-08-2025
+Hora: 00:53:18
+Sucursal: San Diego
+Nota: ass con mayonesa casera
+------------------------------------------------
+Productos:
+• ass italiano x3
+
+⚠️ Esta orden también incluye productos de: Sushi

@@ -1,0 +1,382 @@
+{
+  "Menu": [
+    {
+      "id": 1,
+      "nombre": "Churrasco de Vacuno a la Plancha",
+      "detalle": "Churrasco + Ensalada mixta + Postre del día",
+      "descripcion": "Churrasco de vacuno a la plancha, servido con ensalada fresca y postre del día.",
+      "precio": 6000,
+      "habilitado": true
+    },
+    {
+      "id": 2,
+      "nombre": "Acelga a la Crema",
+      "detalle": "Acelga + Ensalada mixta + Postre del día",
+      "descripcion": "Acelga salteada en crema suave, perfecta para una opción liviana y deliciosa.",
+      "precio": 5000,
+      "habilitado": true
+    },
+    {
+      "id": 3,
+      "nombre": "Chuleta de Cerdo",
+      "detalle": "Chuleta + Ensalada + Postre del día",
+      "descripcion": "Jugosas y doradas al punto, nuestras chuletas de cerdo están sazonadas con especias caseras y selladas a la plancha para conservar todo su sabor.",
+      "precio": 6000,
+      "habilitado": true
+    },
+    {
+      "id": 4,
+      "nombre": "Tortilla Espinaca y Zanahoria",
+      "detalle": "Tortilla + Ensalada mixta + Postre del día",
+      "descripcion": "Una opción vegetariana llena de sabor, nuestra tortilla de espinaca y zanahoria es suave, sabrosa y muy nutritiva.",
+      "precio": 5500,
+      "habilitado": true
+    },
+    {
+      "id": 5,
+      "nombre": "Charquicán con Huevo",
+      "detalle": "Charquicán + Ensalada mixta + Postre",
+      "descripcion": "Clásico chileno, con carne y verduras cocinadas lentamente, coronado con un huevo frito. Perfecto para el almuerzo.",
+      "precio": 6000,
+      "habilitado": true
+    },
+    {
+      "id": 6,
+      "nombre": "Fajitas de Pollo",
+      "detalle": "Fajitas de pollo con verduras",
+      "descripcion": "Pollo salteado con pimentón y cebolla, envuelto en tortilla suave. Ideal para una comida ligera y sabrosa.",
+      "precio": 5000,
+      "habilitado": true
+    },
+    {
+      "id": 7,
+      "nombre": "Gohan Mixto",
+      "detalle": "Arroz + salmón + palta + queso crema",
+      "descripcion": "Inspirado en sabores orientales, este gohan incluye salmón fresco, palta cremosa y un toque de queso crema.",
+      "precio": 6000,
+      "habilitado": true
+    },
+    {
+      "id": 8,
+      "nombre": "Albóndigas en Salsa",
+      "detalle": "Albóndigas + Ensalada mixta + Postre del día",
+      "descripcion": "Albóndigas en salsa de tomate casera con especias suaves, acompañadas con ensalada fresca y postre.",
+      "precio": 6000,
+      "habilitado": true
+    },
+    {
+      "id": 9,
+      "nombre": "Pulpa de Cerdo a la Mostaza",
+      "detalle": "Pulpa + Acompañamiento + Ensalada + Postre",
+      "descripcion": "Pulpa de cerdo cocinada lentamente en salsa de mostaza, con acompañamiento a elección, ensalada mixta y postre del día.",
+      "precio": 6590,
+      "habilitado": true
+    },
+    {
+      "id": 10,
+      "nombre": "Tallarines o Arroz a la Boloñesa",
+      "detalle": "Tallarines/arroz + Ensalada mixta + Postre del día",
+      "descripcion": "Pasta o arroz con deliciosa salsa boloñesa, ensalada fresca y un postre tradicional.",
+      "precio": 6000,
+      "habilitado": true
+    },
+    {
+      "id": 11,
+      "nombre": "Porotos Granados",
+      "detalle": "Porotos Granados + Ensalada Chilena",
+      "descripcion": "Porotos tiernos cocidos con zapallo, choclo y albahaca, acompañados de ensalada chilena.",
+      "precio": 6590,
+      "habilitado": true
+    },
+    {
+      "id": 12,
+      "nombre": "Pechuga de Pavo",
+      "detalle": "Pechuga + Acompañamiento + Ensalada + Postre",
+      "descripcion": "Pechuga de pavo en salsa de ciruelas y manzanas verdes, con acompañamiento, ensalada y postre del día.",
+      "precio": 6590,
+      "habilitado": true
+    },
+    {
+      "id": 13,
+      "nombre": "Pollo Asado Entero",
+      "detalle": "Pollo entero + Papas fritas + Bebida 1.5L",
+      "descripcion": "Pollo entero asado, acompañado de papas fritas y bebida familiar para compartir.",
+      "precio": 34990,
+      "habilitado": true
+    },
+    {
+      "id": 14,
+      "nombre": "Tortilla de Verduras",
+      "detalle": "Tortilla + Ensalada mixta + Postre del día",
+      "descripcion": "Tortilla hecha con verduras salteadas, acompañada de ensalada fresca y postre casero.",
+      "precio": 5000,
+      "habilitado": true
+    },
+    {
+      "id": 15,
+      "nombre": "Humita",
+      "detalle": "Humita 350g aprox.",
+      "descripcion": "Clásica humita chilena hecha con choclo molido y albahaca, cocida en su propia hoja.",
+      "precio": 3490,
+      "habilitado": true
+    },
+    {
+      "id": 16,
+      "nombre": "Lasaña de Verdura",
+      "detalle": "Lasaña + Ensalada mixta + Postre del día",
+      "descripcion": "Capas de verduras frescas, pasta y salsa bechamel, acompañadas de ensalada y postre.",
+      "precio": 6000,
+      "habilitado": true
+    },
+    {
+      "id": 17,
+      "nombre": "Lasaña Boloñesa",
+      "detalle": "Lasaña + Ensalada mixta + Postre del día",
+      "descripcion": "Lasaña casera con carne molida en salsa boloñesa, más ensalada fresca y postre dulce.",
+      "precio": 6000,
+      "habilitado": true
+    },
+    {
+      "id": 18,
+      "nombre": "Pechuga a la Plancha",
+      "detalle": "Pechuga + Ensalada mixta + Postre del día",
+      "descripcion": "Pechuga de pollo a la plancha, saludable y sabrosa, con ensalada fresca y postre.",
+      "precio": 6000,
+      "habilitado": true
+    },
+    {
+      "id": 19,
+      "nombre": "Ensalada Cesar",
+      "detalle": "Lechuga, Queso Parmesano, pollo, Crutones.",
+      "descripcion": "Ensalada fresca con lechuga, pollo, crutones, parmesano y aderezo cremoso.",
+      "precio": 5000,
+      "habilitado": true
+    },
+    {
+      "id": 20,
+      "nombre": "Lomito de Cerdo a la Plancha",
+      "detalle": "Lomito + Ensalada mixta + Postre del día",
+      "descripcion": "Lomito de cerdo a la plancha, con ensalada mixta y un toque dulce con el postre del día.",
+      "precio": 5000,
+      "habilitado": true
+    },
+    {
+      "id": 21,
+      "nombre": "Merluza Apanada",
+      "detalle": "Merluza apanada + Ensalada mixta + Postre del día",
+      "descripcion": "Merluza crujiente y dorada, empanizada al punto perfecto para un sabor suave y delicioso.",
+      "precio": 6000,
+      "habilitado": true
+    },
+    {
+      "id": 22,
+      "nombre": "Tuto Asado",
+      "detalle": "Tuto Asado + Acompañamiento + Postre del día",
+      "descripcion": "Jugoso tuto de pollo asado con arroz blanco, con acompañamiento a elección y postre del día.",
+      "precio": 5500,
+      "habilitado": true
+    },
+    {
+      "id": 23,
+      "nombre": "Pastel de Papas",
+      "detalle": "Pastel de papas",
+      "descripcion": "Pastel de papas con carne molida, cubierto con puré de papas cremoso y gratinado al horno.",
+      "precio": 6000,
+      "habilitado": true
+    },
+    {
+      "id": 24,
+      "nombre": "Costillar de Cerdo",
+      "detalle": "Costillar al horno",
+      "descripcion": "Costillar de cerdo tierno y jugoso, hecho al horno con especias y hierbas frescas.",
+      "precio": 6000,
+      "habilitado": true
+    },
+    {
+      "id": 25,
+      "nombre": "Lentejas con Carne Molida",
+      "detalle": "Lentejas + Ensalada mixta + Postre del día + Pan de mesa",
+      "descripcion": "Lentejas cocidas con carne molida y especias, acompañadas de ensalada fresca, postre y pan de mesa.",
+      "precio": 6000,
+      "habilitado": true
+    },
+    {
+      "id": 26,
+      "nombre": "Consomé de Pollo",
+      "detalle": "Consomé de pollo",
+      "descripcion": "Caldo de pollo con verduras frescas, ideal para reconfortar el cuerpo.",
+      "precio": 1990,
+      "habilitado": true
+    }
+  ],
+  "Acompañamientos": [
+    {
+      "id": 1,
+      "nombre": "Puré",
+      "detalle": "Puré de papas casero",
+      "descripcion": "Clásico puré de papas, suave y cremoso.",
+      "precio": 2590,
+      "habilitado": true
+    },
+    {
+      "id": 2,
+      "nombre": "Arroz",
+      "detalle": "Arroz blanco",
+      "descripcion": "Arroz graneado y esponjoso.",
+      "precio": 2590,
+      "habilitado": true
+    },
+    {
+      "id": 3,
+      "nombre": "Tallarines",
+      "detalle": "Tallarines",
+      "descripcion": "Tallarines al dente para acompañar tu plato principal.",
+      "precio": 2590,
+      "habilitado": true
+    },
+    {
+      "id": 4,
+      "nombre": "Ensalada Mixta",
+      "detalle": "Ensalada Mixta",
+      "descripcion": "Lechuga, tomate y zanahoria. ¡Fresca y saludable!",
+      "precio": 2590,
+      "habilitado": true
+    },
+    {
+      "id": 5,
+      "nombre": "Papas Fritas Chica",
+      "detalle": "",
+      "descripcion": "Papas fritas pequeñas.",
+      "precio": 1990,
+      "habilitado": true
+    },
+    {
+      "id": 6,
+      "nombre": "Papas Fritas Medianas",
+      "detalle": "",
+      "descripcion": "Papas fritas mediana.",
+      "precio": 3490,
+      "habilitado": true
+    },
+    {
+      "id": 7,
+      "nombre": "Papas Fritas Grandes",
+      "detalle": "",
+      "descripcion": "Papas fritas grande.",
+      "precio": 4990,
+      "habilitado": true
+    }
+  ],
+  "Empanadas": [
+    {
+      "id": 1,
+      "nombre": "Empanada de queso y camarones",
+      "detalle": "Empanada frita de camarón queso",
+      "descripcion": "Queso fundido con camarones frescos en una masa crujiente. Perfecta para los amantes del mar.",
+      "precio": 2300,
+      "habilitado": true
+    },
+    {
+      "id": 2,
+      "nombre": "Empanada de queso y pollo",
+      "detalle": "Pollo, queso y orégano",
+      "descripcion": "Sabrosa mezcla de pollo desmenuzado con queso derretido y un toque de orégano en masa frita.",
+      "precio": 2300,
+      "habilitado": true
+    },
+    {
+      "id": 3,
+      "nombre": "Empanada napolitana",
+      "detalle": "Choclo, tomate, jamón, queso y orégano",
+      "descripcion": "Inspirada en la pizza napolitana, esta empanada mezcla sabores clásicos en una crujiente experiencia.",
+      "precio": 2000,
+      "habilitado": true
+    },
+    {
+      "id": 4,
+      "nombre": "Empanada de queso y champiñones",
+      "detalle": "Empanada frita de champiñones",
+      "descripcion": "Delicada combinación de champiñones salteados con queso derretido en masa dorada.",
+      "precio": 2000,
+      "habilitado": true
+    },
+    {
+      "id": 5,
+      "nombre": "Empanada de queso",
+      "detalle": "Empanada frita de queso",
+      "descripcion": "Clásica empanada rellena de queso fundido, ideal para acompañar con pebre o sola.",
+      "precio": 1700,
+      "habilitado": true
+    },
+    {
+      "id": 6,
+      "nombre": "Empanada de jamón y queso",
+      "detalle": "Jamón y queso",
+      "descripcion": "Una deliciosa combinación de jamón cocido y queso derretido en una empanada crocante.",
+      "precio": 2000,
+      "habilitado": true
+    }
+  ],
+  "Papas fritas": [
+    {
+      "id": 1,
+      "nombre": "Papas Fritas tradicional individual",
+      "descripcion": "",
+      "precio": 1500
+    },
+    {
+      "id": 2,
+      "nombre": "Papas Fritas tradiocional mediana",
+      "descripcion": "",
+      "precio": 3000
+    },
+    {
+      "id": 3,
+      "nombre": "Papas Fritas tradiocional grande",
+      "descripcion": "",
+      "precio": 5000
+    },
+    {
+      "id": 4,
+      "nombre": "Papas Fritas tradiocional familiar",
+      "descripcion": "",
+      "precio": 12000
+    },
+    {
+      "id": 5,
+      "nombre": "Papas Fritas especial individual",
+      "descripcion": "",
+      "precio": 4500
+    },
+    {
+      "id": 6,
+      "nombre": "Papas Fritas especial mediana",
+      "descripcion": "",
+      "precio": 8000
+    },
+    {
+      "id": 7,
+      "nombre": "Papas Fritas especial grande",
+      "descripcion": "",
+      "precio": 13000
+    }
+  ],
+  "Bebestibles": [
+    {
+      "id": 1,
+      "nombre": "Bebida en lata 350 ml",
+      "detalle": "Bebidas: Coca Cola, Sprite.",
+      "descripcion": "Bebida en lata de 350 ml, opción refrescante para acompañar tus comidas.",
+      "precio": 2000,
+      "habilitado": true
+    },
+    {
+      "id": 2,
+      "nombre": "Bebida 1.5 L",
+      "detalle": "Bebidas: Coca Cola, Sprite.",
+      "descripcion": "Botella de 1.5 litros ideal para compartir con la familia.",
+      "precio": 3500,
+      "habilitado": true
+    }
+  ]
+}

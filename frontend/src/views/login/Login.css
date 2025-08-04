@@ -1,0 +1,93 @@
+.logo {
+  width: 18%;
+}
+.form {
+  background-image: linear-gradient(
+    rgba(23, 192, 141, 0.8) 0%,
+    rgb(1, 116, 87) 100%
+  );
+  border-radius: 30px;
+  height: 320px;
+  width: 340px;
+  margin-top: 0px;
+}
+.form div {
+  width: 80%;
+}
+
+.titulo {
+  color: white;
+}
+
+/* Activado (modo oscuro) */
+/* ---- botón flotante, tal cual lo tenías ---- */
+.theme-toggle {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  width: 60px;
+  height: 30px;
+  border-radius: 30px;
+  background: linear-gradient(to right, #e0e0e0, #c0c0c0);
+  border: 2px solid #ccc;
+  display: flex;
+  align-items: center;
+  padding: 2px;
+  cursor: pointer;
+  transition: background 0.3s;
+  z-index: 1000;
+}
+.theme-toggle .circle {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background-color: #f9f9f9;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: transform 0.3s, background-color 0.3s;
+}
+.theme-toggle.active {
+  background: linear-gradient(to right, #333, #444);
+}
+.theme-toggle.active .circle {
+  transform: translateX(30px);
+  background-color: #222;
+  color: #f1f1f1;
+}
+
+/* === Capa de filtro para modo oscuro === */
+.dark-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: 999;
+  pointer-events: none;
+  filter: brightness(0.7) contrast(2) saturate(1);
+  backdrop-filter: grayscale(1);
+  transition: filter 0.3s ease;
+}
+
+/* ocultar capa cuando no está en modo oscuro */
+.dark-overlay.hidden {
+  display: none;
+}
+.login-wrapper {
+  height: 80vh; /* toma toda la altura de la pantalla */
+  display: flex;
+  justify-content: center !important;
+  align-items: center !important;
+  flex-direction: column;
+  margin-bottom: 100px;
+}
+
+.creador {
+  font-size: 0.875rem;
+  color: #312e2e;
+  z-index: -1000;
+}
+.dark-mode .creador {
+  color: #adb5bd;
+}

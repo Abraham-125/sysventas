@@ -1,0 +1,78 @@
+.nav-link {
+  color: rgba(255, 255, 255, 0.616) !important;
+  border: none;
+  border-radius: 10px;
+  margin: 5px;
+  font-size: 20px !important;
+  font-weight: bold !important;
+}
+
+.nav-link.active {
+  color: white !important;
+  border: none;
+  border-radius: 10px;
+  margin: 5px;
+  font-size: 20px !important;
+  font-weight: bold !important;
+}
+
+.formulario-crear-cajero {
+  max-width: 400px;
+  width: 100%;
+  background-image: linear-gradient(
+    rgba(23, 192, 141, 0.8) 0%,
+    rgb(1, 116, 87) 100%
+  );
+  padding: 40px;
+  border-radius: 20px;
+  margin-top: 40px;
+}
+
+/* Título dinámico */
+.vista-titulo {
+  padding-top: 20px;
+}
+
+/* Contenedor gráfico */
+.contenedor-grafico {
+  max-height: 70vh;
+  padding-top: 30px;
+  background-color: white;
+  max-width: 65vw;
+  border-radius: 20px;
+  margin: auto;
+  display: flex;
+  justify-content: center;
+}
+
+.modal-overlay {
+  display: block;
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+.barras {
+  height: 360px !important;
+}
+
+.pie {
+  height: 360px !important;
+}
+
+.dont {
+  height: 360px !important;
+}
+
+.navbar-brand {
+  padding: 10px;
+  margin: 10px;
+  font-weight: bold !important;
+}
+
+.creador {
+  font-size: 0.875rem;
+  color: #312e2e;
+  z-index: -1000;
+}
+.dark-mode .creador {
+  color: #adb5bd;
+}

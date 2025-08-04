@@ -1,0 +1,108 @@
+.menu-principal {
+  background-image: linear-gradient(rgba(23, 192, 141, 0.8), rgb(1, 116, 87));
+  border-radius: 20px;
+  height: 80vh;
+  margin-top: 30px;
+}
+
+.titulo {
+  font-size: 30px;
+  font-weight: 700;
+  padding-top: 10px;
+}
+
+.contenido-menu {
+  height: calc(100% - 60px);
+  margin-right: 0px !important;
+}
+
+.seccion-izquierda,
+.seccion-derecha {
+  height: 100%;
+  padding: 20px;
+  overflow-y: auto;
+}
+
+/* 🧾 Fondo blanco solo para la derecha */
+.seccion-derecha {
+  background-color: #ffffff;
+}
+
+/* 🔘 Botones dentro de la izquierda */
+.seccion-izquierda .btn {
+  font-size: 18px;
+  font-weight: 500;
+}
+
+/* 🎚️ Scroll personalizado para secciones */
+.seccion-izquierda::-webkit-scrollbar,
+.seccion-derecha::-webkit-scrollbar {
+  width: 10px;
+}
+
+.seccion-izquierda::-webkit-scrollbar-track,
+.seccion-derecha::-webkit-scrollbar-track {
+  background: #f7ce98;
+}
+
+.seccion-izquierda::-webkit-scrollbar-thumb,
+.seccion-derecha::-webkit-scrollbar-thumb {
+  background: #f08140;
+}
+
+.btn-outline-secondary {
+  background-color: rgb(75, 75, 75) !important;
+  border: none !important;
+  color: white !important;
+}
+.btn-outline-secondary:hover {
+  background-color: rgb(48, 48, 48) !important;
+}
+
+.btn-productos {
+  padding: 14px !important;
+}
+
+.btn-productos:hover {
+  box-shadow: 0 4px 0px #f35e23;
+  transition: filter 0.2s;
+}
+
+.btn-productos:active {
+  background-color: #e46217 !important;
+  transition: background-color 0.1s;
+}
+body.dark-mode .seccion-derecha {
+  background-image: linear-gradient(
+    to top,
+    rgb(0, 0, 0) 40%,
+    rgb(56, 56, 56) 100%
+  );
+}
+
+.skeleton-box {
+  background: linear-gradient(90deg, #eee 25%, #ddd 37%, #eee 63%);
+  background-size: 400% 100%;
+  animation: shimmer 1.2s infinite;
+  border-radius: 8px;
+}
+
+.skeleton-title {
+  height: 40px;
+  width: 50%;
+  margin: 0 auto;
+}
+
+.skeleton-button {
+  height: 48px;
+  width: 100%;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -400px 0;
+  }
+  100% {
+    background-position: 400px 0;
+  }
+}

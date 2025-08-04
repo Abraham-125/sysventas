@@ -1,0 +1,19 @@
+.logo-flotante {
+  position: fixed;
+  top: 80px;
+  left: 40px;
+  width: 160px;
+}
+
+.btn-cerrar-sesion {
+  color: white !important;
+}
+
+.creador {
+  font-size: 0.875rem;
+  color: #312e2e;
+  z-index: -1000;
+}
+.dark-mode .creador {
+  color: #adb5bd;
+}

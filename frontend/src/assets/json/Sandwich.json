@@ -1,0 +1,346 @@
+{
+  "Ass": [
+    {
+      "id": 1,
+      "nombre": "Ass Italiano",
+      "descripcion": "Exquisito Ass Ialiano. 16 cm.",
+      "precio": 3500
+    },
+    {
+      "id": 2,
+      "nombre": "Ass Barros Luco",
+      "descripcion": "Deliciosa carne, con queso fundido. 16 cm.",
+      "precio": 3500
+    }
+  ],
+  "Vienesas": [
+    {
+      "id": 1,
+      "nombre": "Vienesa Sola",
+      "descripcion": "",
+      "precio": 1200
+    },
+    {
+      "id": 2,
+      "nombre": "Vienesa Italiana",
+      "descripcion": "",
+      "precio": 2200
+    },
+    {
+      "id": 3,
+      "nombre": "Vienesa Barros Luco",
+      "descripcion": "",
+      "precio": 2200
+    },
+    {
+      "id": 4,
+      "nombre": "Vienesa Completo",
+      "descripcion": "",
+      "precio": 1800
+    },
+    {
+      "id": 5,
+      "nombre": "Vienesa Chacarero",
+      "descripcion": "",
+      "precio": 2500
+    },
+    {
+      "id": 6,
+      "nombre": "Vienesa Luco y Champiñon",
+      "descripcion": "",
+      "precio": 2500
+    },
+    {
+      "id": 7,
+      "nombre": "Vienesa Dinamico",
+      "descripcion": "",
+      "precio": 2500
+    },
+    {
+      "id": 8,
+      "nombre": "Vienesa a lo Pobre",
+      "descripcion": "",
+      "precio": 2500
+    }
+  ],
+  "Empanadas": [
+    {
+      "id": 1,
+      "nombre": "Empanada de queso mediana",
+      "descripcion": "",
+      "precio": 1500
+    },
+    {
+      "id": 2,
+      "nombre": "Empanada de queso grande",
+      "descripcion": "Sabrosa mezcla de pollo desmenuzado con queso derretido y un toque de orégano en masa frita.",
+      "precio": 1800
+    },
+    {
+      "id": 3,
+      "nombre": "Empanada camaron queso mediana",
+      "descripcion": "",
+      "precio": 2000
+    },
+    {
+      "id": 4,
+      "nombre": "Empanada camaron queso grandes",
+      "descripcion": "",
+      "precio": 2500
+    },
+    {
+      "id": 5,
+      "nombre": "Empanada de pollo queso mediana",
+      "descripcion": "",
+      "precio": 2000
+    },
+    {
+      "id": 6,
+      "nombre": "Empanada de pollo queso grande",
+      "descripcion": "",
+      "precio": 2500
+    },
+    {
+      "id": 7,
+      "nombre": "Empanada napolitana mediana",
+      "descripcion": "",
+      "precio": 1700
+    },
+    {
+      "id": 8,
+      "nombre": "Empanada napolitana grande",
+      "descripcion": "",
+      "precio": 2000
+    },
+    {
+      "id": 9,
+      "nombre": "Empanada de champiñon queso mediana",
+      "descripcion": "",
+      "precio": 1700
+    },
+    {
+      "id": 10,
+      "nombre": "Empanada de champiñon queso grande",
+      "descripcion": "",
+      "precio": 2000
+    },
+    {
+      "id": 11,
+      "nombre": "Empanada de jamon queso mediana",
+      "descripcion": "",
+      "precio": 1700
+    },
+    {
+      "id": 12,
+      "nombre": "Empanada de jamon queso grande",
+      "descripcion": "",
+      "precio": 2000
+    },
+    {
+      "id": 13,
+      "nombre": "Empanada de aceituna queso mediana",
+      "descripcion": "",
+      "precio": 1700
+    },
+    {
+      "id": 14,
+      "nombre": "Empanada de aceituna queso grande",
+      "descripcion": "",
+      "precio": 2000
+    },
+    {
+      "id": 15,
+      "nombre": "Empanada de palmito queso mediana",
+      "descripcion": "",
+      "precio": 1700
+    },
+    {
+      "id": 16,
+      "nombre": "Empanada de palmito queso grande",
+      "descripcion": "",
+      "precio": 2000
+    },
+    {
+      "id": 17,
+      "nombre": "Empanada de choclo queso mediana",
+      "descripcion": "",
+      "precio": 1700
+    },
+    {
+      "id": 18,
+      "nombre": "Empanada de choclo queso grande",
+      "descripcion": "",
+      "precio": 2000
+    },
+    {
+      "id": 19,
+      "nombre": "Empanada de pino al horno",
+      "descripcion": "",
+      "precio": 2500
+    },
+    {
+      "id": 20,
+      "nombre": "Empanada de queso de hoja",
+      "descripcion": "",
+      "precio": 2500
+    }
+  ],
+  "Papas fritas": [
+    {
+      "id": 1,
+      "nombre": "Papas Fritas tradicional individual",
+      "descripcion": "",
+      "precio": 1500
+    },
+    {
+      "id": 2,
+      "nombre": "Papas Fritas tradiocional mediana",
+      "descripcion": "",
+      "precio": 3000
+    },
+    {
+      "id": 3,
+      "nombre": "Papas Fritas tradiocional grande",
+      "descripcion": "",
+      "precio": 5000
+    },
+    {
+      "id": 4,
+      "nombre": "Papas Fritas tradiocional familiar",
+      "descripcion": "",
+      "precio": 12000
+    },
+    {
+      "id": 5,
+      "nombre": "Papas Fritas especial individual",
+      "descripcion": "",
+      "precio": 4500
+    },
+    {
+      "id": 6,
+      "nombre": "Papas Fritas especial mediana",
+      "descripcion": "",
+      "precio": 8000
+    },
+    {
+      "id": 7,
+      "nombre": "Papas Fritas especial grande",
+      "descripcion": "",
+      "precio": 13000
+    }
+  ],
+  "Churrascos": [
+    {
+      "id": 1,
+      "nombre": "Churrasco solo",
+      "descripcion": "Churrasco, en pan frica. 12 cm.",
+      "precio": 3000
+    },
+    {
+      "id": 2,
+      "nombre": "Churrasco Italiano",
+      "descripcion": "Churrasco con tomate, palta y mayonesa, en pan frica. 12 cm.",
+      "precio": 4500
+    },
+    {
+      "id": 3,
+      "nombre": "Churrasco Barros Luco",
+      "descripcion": "Churrasco con queso, en pan frica. 12 cm.",
+      "precio": 4500
+    },
+    {
+      "id": 4,
+      "nombre": "Churrasco Completo",
+      "descripcion": "Churrasco con chucrut, salsa americana y mayonesa, en pan frica. 12 cm.",
+      "precio": 4500
+    },
+    {
+      "id": 5,
+      "nombre": "Churrasco Chacarero",
+      "descripcion": "Churrasco con tomate, porotos verdes y ají verde, en pan frica. 12 cm.",
+      "precio": 5000
+    },
+    {
+      "id": 6,
+      "nombre": "Churrasco Luco al Champiñón",
+      "descripcion": "Churrasco con queso y champiñones salteados. 12 cm.",
+      "precio": 5000
+    },
+    {
+      "id": 7,
+      "nombre": "Churrasco Dinámico",
+      "descripcion": "Churrasco con chucrut, salsa americana, tomate, palta y mayonesa, en pan frica. 12 cm.",
+      "precio": 5000
+    },
+    {
+      "id": 8,
+      "nombre": "Churrasco a lo pobre",
+      "descripcion": "",
+      "precio": 4500
+    }
+  ],
+  "Lomo": [
+    {
+      "id": 1,
+      "nombre": "Lomo solo",
+      "descripcion": "Lomo, en pan frica. 12 cm.",
+      "precio": 2500
+    },
+    {
+      "id": 2,
+      "nombre": "Lomo Italiano",
+      "descripcion": "Lomo con tomate, palta y mayonesa, en pan frica. 12 cm.",
+      "precio": 4000
+    },
+    {
+      "id": 3,
+      "nombre": "Lomo Barros Luco",
+      "descripcion": "Lomo con queso, en pan frica. 12 cm.",
+      "precio": 4000
+    },
+    {
+      "id": 4,
+      "nombre": "Lomo Completo",
+      "descripcion": "Lomo con chucrut, salsa americana y mayonesa, en pan frica. 12 cm.",
+      "precio": 4000
+    },
+    {
+      "id": 5,
+      "nombre": "Lomo Chacarero",
+      "descripcion": "Lomo con tomate, porotos verdes y ají verde, en pan frica. 12 cm.",
+      "precio": 4500
+    },
+    {
+      "id": 6,
+      "nombre": "Lomo Luco y Champiñón",
+      "descripcion": "Lomo con queso y champiñones salteados. 12 cm.",
+      "precio": 4500
+    },
+    {
+      "id": 7,
+      "nombre": "Lomo Dinámico",
+      "descripcion": "Lomo con chucrut, salsa americana, tomate, palta y mayonesa, en pan frica. 12 cm.",
+      "precio": 7000
+    },
+    {
+      "id": 8,
+      "nombre": "Lomo a lo pobre",
+      "descripcion": "Lomo con chucrut, salsa americana, tomate, palta y mayonesa, en pan frica. 12 cm.",
+      "precio": 4500
+    }
+  ],
+  "Bebestibles": [
+    {
+      "id": 1,
+      "nombre": "Bebidas de 1.5 L",
+      "descripcion": "Fanta Naranja, Sprite, Sprite Zero, Coca-Cola y Coca-Cola Sin Azúcar",
+      "precio": 3500
+    },
+    {
+      "id": 2,
+      "nombre": "Latas de 350 ml",
+      "descripcion": "Fanta Naranja, Sprite, Sprite Zero, Coca-Cola y Coca-Cola Sin Azúcar",
+      "precio": 2000
+    }
+  ]
+}

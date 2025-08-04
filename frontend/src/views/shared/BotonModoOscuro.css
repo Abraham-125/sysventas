@@ -1,0 +1,53 @@
+/* 🔘 Contenedor del interruptor */
+.theme-toggle {
+  position: fixed;
+  top: 120px;
+  right: 90px;
+  width: 60px;
+  height: 30px;
+  border-radius: 30px;
+  background: linear-gradient(to right, #e0e0e0, #c0c0c0);
+  border: 2px solid #ccc;
+  display: flex;
+  align-items: center;
+  padding: 2px;
+  cursor: pointer;
+  transition: background 0.3s;
+  z-index: 1000;
+}
+
+/* 🌕 Círculo interior (ícono) */
+.theme-toggle .circle {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background-color: #f9f9f9;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: transform 0.3s, background-color 0.3s;
+  color: #333;
+  font-size: 1rem;
+}
+
+/* 🌙 Estilo cuando el toggle está activo (modo oscuro) */
+.theme-toggle.active {
+  background: linear-gradient(to right, #333, #444);
+}
+.theme-toggle.active .circle {
+  transform: translateX(30px);
+  background-color: #222;
+  color: #f1f1f1;
+}
+
+/* 🌑 Estilo para modo oscuro */
+body.dark-mode {
+  background-image: linear-gradient(
+    to top,
+    rgb(0, 0, 0) 40%,
+    rgb(56, 56, 56) 100%
+  );
+}
+.fa-circle {
+  color: #919191;
+}

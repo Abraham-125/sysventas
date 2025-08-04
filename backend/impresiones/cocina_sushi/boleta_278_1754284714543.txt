@@ -1,0 +1,8 @@
+ORDEN COCINA - Sushi
+Boleta: 278
+Fecha: 04-08-2025
+Hora: 01:18:34
+Sucursal: Peñalolén
+------------------------------------------------
+Productos:
+• camarones furay x2

@@ -1,0 +1,39 @@
+.toast {
+  background-image: linear-gradient(
+    to right,
+    rgb(0, 136, 113) 10%,
+    rgba(15, 219, 168, 0.836) 80%,
+    rgb(4, 122, 87, 0) 100%
+  ) !important;
+  color: rgb(0, 0, 0) !important;
+  right: 10px !important;
+  border-radius: 18px 0px 0px 18px !important;
+  border: none !important;
+  box-shadow: none !important;
+  background-color: transparent !important;
+}
+
+.btn-close {
+  filter: invert(1) !important;
+}
+
+.toast-body .titulo {
+  color: white;
+  font-size: 20px !important;
+  font-weight: bold !important;
+}
+
+.toast-body {
+  height: 60px;
+  background-color: transparent !important;
+}
+.toast-body .icono {
+  margin-left: 30px;
+  color: white;
+  scale: 2;
+}
+.toast-body .mensaje {
+  margin-left: 6px;
+  color: rgba(255, 255, 255, 0.658);
+  font-weight: bold;
+}
